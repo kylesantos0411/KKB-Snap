@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "KKB Snap",
+    "slug": "kkb-snap",
+    "scheme": "kkbsnap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kkbsnap.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow KKB Snap to scan receipts.",
+          "photosPermission": "Allow KKB Snap to import receipt photos.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
